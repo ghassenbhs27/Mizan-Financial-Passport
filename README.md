@@ -31,19 +31,19 @@ Our goal is to help small business owners understand their financial situation, 
 ## 📸 Application Preview
 
 ### Landing Page
-![MIZAN Landing Page](docs/screenshots/landingpage.png)
+![MIZAN Landing Page](./landingpage.png)
 
 ### Dashboard
-![MIZAN Dashboard](docs/screenshots/dashboard.png)
+![MIZAN Dashboard](./dashboard.png)
 
-### Transactions Management
-![Transactions](docs/screenshots/transactions.png)
+### Transactions
+![Transactions](./transactions.png)
 
 ### AI Financial Assistant
-![AI Assistant](docs/screenshots/ai_assistant.png)
+![AI Assistant](./ai_assistant.png)
 
 ### Financial Passport
-![Financial Passport](docs/screenshots/financial-passport.png)
+![Financial Passport](./financial%20passport.png)
 
 ---
 
